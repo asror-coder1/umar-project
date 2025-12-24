@@ -1,0 +1,53 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+button{
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* header start */
+
+.header {
+    background-color: rgb(105, 220, 153);
+}
+
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-img {
+}
+.header__nav {
+
+}
+.header-list {
+        display: flex;
+        gap: 62px;    
+}
+.header-item {
+}
+.header-btn {
+    width: 162px;
+    height: 52px;
+    border-radius: 8px;
+    border: none;
+    background-color: #F4C44C;
+    color: black;
+}
